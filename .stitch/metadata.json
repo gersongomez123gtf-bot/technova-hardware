@@ -1,0 +1,28 @@
+{
+  "projectId": "18397635422299471420",
+  "title": "TechNova Hardware — Taller técnico nocturno",
+  "projectUrl": "https://stitch.withgoogle.com/projects/18397635422299471420",
+  "designSystem": {
+    "name": "TechNova Hardware",
+    "assetId": "e979cac6163e4a5bb681e86b14cf173a"
+  },
+  "screens": [
+    {
+      "id": "1bc451a20f23441297927a88045718f6",
+      "name": "projects/18397635422299471420/screens/1bc451a20f23441297927a88045718f6",
+      "title": "TechNova Hardware — Landing Page",
+      "deviceType": "DESKTOP",
+      "width": 2560,
+      "height": 10226,
+      "files": {
+        "html": ".stitch/designs/home-desktop.html",
+        "screenshot": ".stitch/designs/home-desktop.png"
+      },
+      "stitch": {
+        "htmlResource": "projects/18397635422299471420/files/63c8dd9aff074ad39e58e1f52441cd39",
+        "screenshotResource": "projects/18397635422299471420/files/4f327d84f42547d9a9a0c8e8ecf72e2f"
+      },
+      "status": "approved_and_implemented"
+    }
+  ]
+}

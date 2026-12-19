@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#070C16">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Venta de hardware, actualización de equipos y mantenimiento de computadoras para hogares y negocios. Cotiza con TechNova Hardware.">
+  <title>TechNova Hardware | Hardware y mantenimiento</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="icon-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20 8H6M10 20h.01M17 20h.01"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.9 7.5 9.5 4.3-1.6 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+    <symbol id="icon-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5-5L12 3.6 9.6 6 7.3 3.7a4 4 0 0 0 5 5L4 17a2.1 2.1 0 0 0 3 3l8.3-8.3a4 4 0 0 0 5-5L18 9l-2.4-2.4L18 4.3a4 4 0 0 0-3.3 2Z"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2c0 8.8 7.2 16 16 16a2 2 0 0 0 2-2v-3l-4-1-1.5 2a13 13 0 0 1-8.5-8.5L9 7 8 3Z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M7 7l1 14h8l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="icon-headset" viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 14h3v6H5a1 1 0 0 1-1-1v-5ZM20 14h-3v6h2a1 1 0 0 0 1-1v-5ZM17 20c0 1-2 2-4 2"/></symbol>
+    <symbol id="icon-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="m2 20 2-4h16l2 4H2Z"/></symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15ZM5 14l.8 2.2L8 17l-2.2.8L5 20l-.8-2.2L2 17l2.2-.8L5 14Z"/></symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.1Z"/><path d="M8 7.8c.3-.4.6-.3.8-.1l1.1 2c.1.3 0 .5-.2.7l-.6.7c.7 1.5 1.8 2.6 3.4 3.3l.7-.8c.2-.2.4-.3.7-.2l2 1c.3.1.4.4.3.7-.3 1.1-1.2 1.8-2.3 1.8-3.7-.2-7.2-3.5-7.5-7.2 0-.8.6-1.5 1.6-1.9Z"/></symbol>
+    <symbol id="icon-box" viewBox="0 0 24 24"><path d="m4 7 8-4 8 4-8 4-8-4ZM4 7v10l8 4 8-4V7M12 11v10"/></symbol>
+    <symbol id="icon-desktop" viewBox="0 0 24 24"><rect x="2.5" y="4" width="12" height="11" rx="1.5"/><path d="M6 20h5M8.5 15v5"/><rect x="17" y="6" width="4.5" height="12" rx="1"/><path d="M19.2 9h.01M19.2 13.5h.01"/></symbol>
+    <symbol id="icon-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="icon-ssd" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h6M7 14h3"/><circle cx="16.5" cy="14" r=".6"/></symbol>
+    <symbol id="icon-ram" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="9" rx="1.5"/><path d="M6 16v3M10 16v3M14 16v3M18 16v3M6.5 10.5h2M10.5 10.5h2M14.5 10.5h2"/></symbol>
+    <symbol id="icon-gpu" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="11" rx="1.5"/><circle cx="9" cy="11.5" r="2.5"/><circle cx="16" cy="11.5" r="2.5"/><path d="M6 17v3M18 17v2"/></symbol>
+    <symbol id="icon-keyboard" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M6 14h12"/></symbol>
+    <symbol id="icon-mouse" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/></symbol>
+    <symbol id="icon-router" viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="6" rx="1.5"/><path d="M7 13V9M17 13V9M7.5 16h.01M11 16h.01M17 16h.01"/><path d="M14 8.5a4 4 0 0 1 5 0"/></symbol>
+    <symbol id="icon-printer" viewBox="0 0 24 24"><path d="M6 9V4h12v5"/><rect x="3" y="9" width="18" height="8" rx="1.5"/><path d="M6 14h12v6H6zM17 11.5h.01"/></symbol>
+  </svg>
+
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span><span class="status-dot"></span> Soporte para hogares y negocios</span>
+      <span class="announcement-hours">Lun–Sáb · 9:00–18:00</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="TechNova Hardware, ir al inicio">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="#icon-cpu"></use></svg></span>
+        <span class="brand-text">TECHNOVA<span>HARDWARE</span></span>
+        <span class="demo-badge">DEMO</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#mantenimiento">Mantenimiento</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="quote-button" type="button" data-open-quote aria-label="Abrir cotización, 0 artículos">
+          <svg aria-hidden="true"><use href="#icon-cart"></use></svg>
+          <span class="quote-button-label">Cotización</span>
+          <span class="quote-count" data-quote-count>0</span>
+        </button>
+        <button class="menu-button" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+          <svg class="menu-icon" aria-hidden="true"><use href="#icon-menu"></use></svg>
+          <svg class="close-icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> TECNOLOGÍA QUE RESPONDE</p>
+          <h1>Hardware que <em>impulsa.</em><br>Soporte que responde.</h1>
+          <p class="hero-description">Equipos, componentes y mantenimiento con asesoría clara. Te ayudamos a elegir bien hoy y a mantener tu tecnología funcionando mañana.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#hardware">Explorar hardware <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+            <a class="button button-secondary" href="#mantenimiento">Solicitar diagnóstico <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+          </div>
+          <ul class="hero-assurances" aria-label="Beneficios del servicio">
+            <li><svg aria-hidden="true"><use href="#icon-check"></use></svg> Asesoría sin complicaciones</li>
+            <li><svg aria-hidden="true"><use href="#icon-check"></use></svg> Garantía por escrito</li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="bay-head">
+            <span class="bay-label">BAY DE DIAGNÓSTICO // TN-01</span>
+            <span class="bay-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="bay-screen">
+            <img src="assets/hero-workstation.svg" alt="Ilustración de una estación de trabajo con monitor, computadora, teclado y componentes" width="680" height="560">
+          </div>
+          <div class="bay-labels">
+            <div class="floating-card floating-card-top">
+              <span class="floating-icon"><svg aria-hidden="true"><use href="#icon-shield"></use></svg></span>
+              <span><strong>Equipo protegido</strong><small>Mantenimiento preventivo</small></span>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span class="pulse-ring" aria-hidden="true"><span></span></span>
+              <span><strong>Soporte especializado</strong><small>Diagnóstico claro y transparente</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="capability-strip" aria-label="Capacidades">
+      <div class="container capability-bar">
+        <div><span>01</span><strong>Venta de hardware</strong><small>Equipos y componentes</small></div>
+        <div><span>02</span><strong>Mantenimiento</strong><small>Preventivo y correctivo</small></div>
+        <div><span>03</span><strong>Actualizaciones</strong><small>Más velocidad y capacidad</small></div>
+        <div><span>04</span><strong>Soporte técnico</strong><small>Hogares y negocios</small></div>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="hardware">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker">CATÁLOGO / 01</p>
+            <h2>El componente correcto.<br><span>Sin adivinar.</span></h2>
+          </div>
+          <p>Seleccionamos opciones para trabajo, estudio y entretenimiento. Agrega lo que necesitas y recibe una cotización personalizada.</p>
+        </div>
+
+        <div class="catalog-controls reveal">
+          <div class="catalog-toolbar">
+            <label class="search-field">
+              <span class="sr-only">Buscar productos</span>
+              <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+              <input id="product-search" type="search" placeholder="Buscar laptop, SSD, memoria RAM…" autocomplete="off">
+            </label>
+            <label class="sort-field">
+              <span class="sr-only">Ordenar productos</span>
+              <select id="product-sort">
+                <option value="featured">Ordenar: destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="name">Nombre: A—Z</option>
+              </select>
+              <svg aria-hidden="true"><use href="#icon-chevron-down"></use></svg>
+            </label>
+          </div>
+          <div class="category-filters" id="category-filters" role="group" aria-label="Filtrar por categoría"></div>
+        </div>
+        <div class="results-meta"><p id="results-count" aria-live="polite"></p><span>Precios de demostración en USD</span></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-results" id="empty-results" hidden>
+          <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+          <h3>No encontramos ese producto</h3>
+          <p>Prueba con otra palabra o revisa todas las categorías.</p>
+          <button class="button button-secondary" id="clear-filters" type="button">Limpiar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="mantenimiento">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker">MANTENIMIENTO / 02</p>
+            <h2>Menos fallas.<br><span>Más rendimiento.</span></h2>
+          </div>
+          <p>Del diagnóstico a la solución, te explicamos qué tiene tu equipo y qué conviene hacer antes de realizar cualquier trabajo.</p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+
+        <div class="process reveal">
+          <div class="process-intro">
+            <p class="section-kicker">ASÍ DE SIMPLE</p>
+            <h3>Un proceso claro,<br>de principio a fin.</h3>
+          </div>
+          <ol class="process-steps">
+            <li><span>01</span><div><strong>Cuéntanos qué pasa</strong><p>Describe la falla o el objetivo que quieres lograr.</p></div></li>
+            <li><span>02</span><div><strong>Revisamos y cotizamos</strong><p>Recibes un diagnóstico y una propuesta antes de autorizar.</p></div></li>
+            <li><span>03</span><div><strong>Resolvemos y entregamos</strong><p>Probamos el equipo y te damos recomendaciones de cuidado.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="nosotros">
+      <div class="container about-layout">
+        <div class="about-copy reveal">
+          <p class="section-kicker">NOSOTROS / 03</p>
+          <h2>Tecnología explicada<br><span>en tu idioma.</span></h2>
+          <p>No se trata de venderte lo más costoso, sino de encontrar lo que realmente necesitas. Combinamos hardware confiable con un servicio técnico cercano y transparente.</p>
+          <a class="text-link" href="#contacto">Hablemos de tu equipo <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a>
+        </div>
+        <div class="values-grid reveal reveal-delay">
+          <article class="value-card value-card-featured">
+            <svg aria-hidden="true"><use href="#icon-shield"></use></svg>
+            <span class="value-number">01</span>
+            <h3>Decisiones con confianza</h3>
+            <p>Presupuesto claro, opciones comparables y garantía por escrito.</p>
+          </article>
+          <article class="value-card">
+            <svg aria-hidden="true"><use href="#icon-headset"></use></svg>
+            <span class="value-number">02</span>
+            <h3>Atención humana</h3>
+            <p>Escuchamos tus necesidades y resolvemos tus dudas sin tecnicismos innecesarios.</p>
+          </article>
+          <article class="value-card">
+            <svg aria-hidden="true"><use href="#icon-cpu"></use></svg>
+            <span class="value-number">03</span>
+            <h3>Soluciones a tu medida</h3>
+            <p>Desde una actualización puntual hasta el equipamiento de tu espacio de trabajo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <p class="section-kicker">PREGUNTAS FRECUENTES</p>
+          <h2 id="faq-title">Antes de llevar<br><span>tu equipo.</span></h2>
+          <p>¿Tienes otra duda? Escríbenos y te orientamos.</p>
+          <a class="text-link" href="#contacto">Hacer una pregunta <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+        </div>
+        <div class="faq-list reveal reveal-delay">
+          <details open>
+            <summary>¿El diagnóstico tiene costo?<svg aria-hidden="true"><use href="#icon-plus"></use></svg></summary>
+            <p>La revisión básica tiene un costo de ejemplo de $250 USD. Si autorizas la reparación, puede descontarse del servicio final; confírmalo al cotizar.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tarda un mantenimiento?<svg aria-hidden="true"><use href="#icon-plus"></use></svg></summary>
+            <p>Depende del estado del equipo y de la disponibilidad de refacciones. Después del diagnóstico recibirás un tiempo estimado antes de autorizar.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cotizar una computadora a mi medida?<svg aria-hidden="true"><use href="#icon-plus"></use></svg></summary>
+            <p>Sí. Cuéntanos para qué la usarás y tu presupuesto; te propondremos una configuración equilibrada, sin componentes innecesarios.</p>
+          </details>
+          <details>
+            <summary>¿Ofrecen garantía?<svg aria-hidden="true"><use href="#icon-plus"></use></svg></summary>
+            <p>Los productos y servicios incluyen condiciones de garantía por escrito. La cobertura y vigencia varían según el trabajo o fabricante.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-grid-pattern" aria-hidden="true"></div>
+          <div class="contact-copy">
+            <p class="section-kicker">CONTACTO / 04</p>
+            <h2>Tu próximo upgrade<br><span>empieza aquí.</span></h2>
+            <p>Cuéntanos qué necesitas. Te responderemos con las mejores opciones para tu equipo y presupuesto.</p>
+            <ul class="contact-details">
+              <li><span><svg aria-hidden="true"><use href="#icon-phone"></use></svg></span><div><small>TELÉFONO / WHATSAPP</small><strong>(55) 0000-0000</strong></div></li>
+              <li><span><svg aria-hidden="true"><use href="#icon-mail"></use></svg></span><div><small>CORREO</small><strong>hola@technova.example</strong></div></li>
+              <li><span><svg aria-hidden="true"><use href="#icon-pin"></use></svg></span><div><small>COBERTURA</small><strong>Atención local y soporte remoto</strong></div></li>
+            </ul>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label>Nombre <input type="text" name="name" placeholder="¿Cómo te llamas?" required maxlength="80" autocomplete="name"></label>
+              <label>Teléfono <input type="tel" name="phone" placeholder="Tu número de contacto" maxlength="30" inputmode="tel" autocomplete="tel"></label>
+            </div>
+            <label>¿Qué necesitas?
+              <select name="service" id="contact-service" required>
+                <option value="">Selecciona una opción</option>
+                <option value="Compra de hardware">Compra de hardware</option>
+                <option value="Mantenimiento preventivo">Mantenimiento preventivo</option>
+                <option value="Diagnóstico y reparación">Diagnóstico y reparación</option>
+                <option value="Optimización y upgrades">Optimización y upgrades</option>
+                <option value="Soporte para negocios">Soporte para negocios</option>
+                <option value="Otro servicio">Otro servicio</option>
+              </select>
+            </label>
+            <label>Cuéntanos los detalles <textarea name="message" rows="4" maxlength="800" placeholder="Ej. Mi laptop tarda mucho en encender y quiero mejorar su velocidad…"></textarea></label>
+            <button class="button button-primary button-full" type="submit"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg> Enviar por WhatsApp <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></button>
+            <p class="form-note"><svg aria-hidden="true"><use href="#icon-shield"></use></svg> No almacenamos tus datos. Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="TechNova Hardware, ir al inicio"><span class="brand-mark"><svg aria-hidden="true"><use href="#icon-cpu"></use></svg></span><span class="brand-text">TECHNOVA<span>HARDWARE</span></span><span class="demo-badge">DEMO</span></a>
+        <p>Hardware confiable y mantenimiento profesional para que tu tecnología nunca se detenga.</p>
+      </div>
+      <div class="footer-links"><strong>EXPLORA</strong><a href="#hardware">Hardware</a><a href="#mantenimiento">Mantenimiento</a><a href="#nosotros">Nosotros</a></div>
+      <div class="footer-links"><strong>AYUDA</strong><a href="#contacto">Cotizar</a><a href="#contacto">Contacto</a><button type="button" data-open-quote>Ver cotización</button></div>
+      <div class="footer-cta"><strong>¿LISTO PARA EMPEZAR?</strong><p>Conversemos sobre tu equipo.</p><a class="button button-primary" href="#contacto">Solicitar cotización <svg aria-hidden="true"><use href="#icon-arrow-right"></use></svg></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> TechNova Hardware. Sitio de demostración.</span><span>Productos, precios y datos de contacto son ejemplos.</span></div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="quote-drawer" id="quote-drawer" role="dialog" aria-modal="true" aria-labelledby="quote-title" hidden>
+    <div class="drawer-header">
+      <div><p class="section-kicker">TU SELECCIÓN</p><h2 id="quote-title">Cotización <span data-quote-count>0</span></h2></div>
+      <button class="icon-button" type="button" id="close-quote" aria-label="Cerrar cotización"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button>
+    </div>
+    <div class="drawer-body" id="quote-items"></div>
+    <div class="drawer-footer" id="quote-footer">
+      <div class="quote-subtotal"><span>Subtotal estimado</span><strong id="quote-subtotal">$0 USD</strong></div>
+      <p>El precio final se confirma al revisar disponibilidad y alcance del servicio.</p>
+      <button class="button button-primary button-full" id="send-quote" type="button"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg> Solicitar por WhatsApp <svg aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></button>
+      <button class="clear-quote" id="clear-quote" type="button">Vaciar cotización</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"><svg aria-hidden="true"><use href="#icon-check"></use></svg><span></span></div>
+  <noscript><div class="noscript-message">Activa JavaScript para usar el catálogo y el cotizador. También puedes contactarnos en hola@technova.example.</div></noscript>
+</body>
+</html>

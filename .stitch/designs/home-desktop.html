@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es-MX"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TechNova Hardware — Hardware que impulsa. Soporte que responde.</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#dae2ff",
+            "on-tertiary-container": "#5a637d",
+            "on-surface": "#dee2f1",
+            "gris-niebla": "#9AA6B8",
+            "primary": "#feffec",
+            "surface-dim": "#0e131e",
+            "outline": "#8f937c",
+            "azul-noche": "#070C16",
+            "on-primary-container": "#556b00",
+            "hueso": "#F2EFE6",
+            "on-primary-fixed": "#161e00",
+            "on-secondary-container": "#002f38",
+            "surface-variant": "#303540",
+            "surface-bright": "#343945",
+            "inverse-primary": "#506600",
+            "alerta": "#FFB454",
+            "surface-container-low": "#161c26",
+            "surface-container-high": "#252a35",
+            "on-secondary-fixed": "#001f26",
+            "secondary-container": "#059fb8",
+            "exito": "#8FE388",
+            "surface-container-lowest": "#090e18",
+            "inverse-on-surface": "#2b303c",
+            "linea": "#1F2C40",
+            "error": "#ffb4ab",
+            "on-background": "#dee2f1",
+            "tertiary-fixed-dim": "#bec6e4",
+            "on-primary": "#283500",
+            "primary-fixed": "#caf24c",
+            "secondary": "#61d5f0",
+            "on-tertiary-fixed-variant": "#3e465f",
+            "on-tertiary": "#273047",
+            "grafito": "#0E1624",
+            "lima-electrico": "#C8F04B",
+            "surface-container": "#1b202a",
+            "primary-fixed-dim": "#aed530",
+            "surface": "#0e131e",
+            "tertiary-container": "#d8e0ff",
+            "cian-dato": "#63D7F2",
+            "surface-container-highest": "#303540",
+            "background": "#0e131e",
+            "on-secondary": "#003640",
+            "tertiary": "#fffdff",
+            "grafito-elevado": "#162133",
+            "on-error": "#690005",
+            "outline-variant": "#444936",
+            "on-secondary-fixed-variant": "#004e5c",
+            "on-surface-variant": "#c5c9b0",
+            "inverse-surface": "#dee2f1",
+            "secondary-fixed": "#aaedff",
+            "on-tertiary-fixed": "#121b31",
+            "on-primary-fixed-variant": "#3c4d00",
+            "secondary-fixed-dim": "#61d5f0",
+            "primary-container": "#c8f04b",
+            "on-error-container": "#ffdad6",
+            "error-container": "#93000a",
+            "surface-tint": "#aed530"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "4px",
+            "margin": "24px",
+            "space-md": "16px",
+            "space-xl": "48px",
+            "space-sm": "8px",
+            "gutter": "24px",
+            "space-lg": "24px"
+          },
+          "fontFamily": {
+            "headline-display-mobile": ["Archivo Narrow"],
+            "label-mono": ["IBM Plex Mono"],
+            "body-md": ["IBM Plex Sans"],
+            "headline-lg": ["Archivo Narrow"],
+            "body-sm": ["IBM Plex Sans"],
+            "headline-md": ["Archivo Narrow"],
+            "headline-display": ["Archivo Narrow"]
+          },
+          "fontSize": {
+            "headline-display-mobile": ["40px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "headline-display": ["64px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tech-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(31, 44, 64, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(31, 44, 64, 0.35) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-azul-noche text-hueso font-body-md text-body-md antialiased tech-grid-bg selection:bg-lima-electrico selection:text-azul-noche">
+<!-- 1. Barra de estado superior -->
+<div class="w-full bg-azul-noche border-b border-linea">
+<div class="max-w-[1240px] mx-auto px-6 h-9 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-lg bg-lima-electrico inline-block"></span>
+<span class="font-body-sm text-body-sm text-gris-niebla">Soporte para hogares y negocios</span>
+</div>
+<div class="font-label-mono text-label-mono text-gris-niebla">Lun–Sáb · 9:00–18:00</div>
+</div>
+</div>
+<!-- 2. Encabezado fijo -->
+<header class="sticky top-0 left-0 w-full z-50 bg-azul-noche/92 border-b border-linea">
+<div class="max-w-[1240px] mx-auto px-6 h-16 flex items-center justify-between">
+<!-- Marca -->
+<a class="flex items-center gap-3 focus:outline-2 focus:outline-cian-dato" href="#inicio">
+<div class="w-9 h-9 rounded-lg border border-lima-electrico bg-grafito flex items-center justify-center text-lima-electrico">
+<span class="material-symbols-outlined text-[20px]">memory</span>
+</div>
+<div class="flex flex-col leading-none">
+<span class="font-headline-md text-headline-md text-hueso tracking-tight">TECHNOVA</span>
+<span class="font-label-mono text-label-mono text-gris-niebla">HARDWARE</span>
+</div>
+<span class="ml-1 px-1.5 py-0.5 rounded bg-lima-electrico text-azul-noche font-label-mono text-label-mono">DEMO</span>
+</a>
+<!-- Navegación -->
+<nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+<a class="font-body-sm text-body-sm text-lima-electrico border-b-2 border-lima-electrico pb-1" href="#inicio">Inicio</a>
+<a class="font-body-sm text-body-sm text-gris-niebla hover:text-hueso transition-colors duration-150" href="#catalogo">Hardware</a>
+<a class="font-body-sm text-body-sm text-gris-niebla hover:text-hueso transition-colors duration-150" href="#mantenimiento">Mantenimiento</a>
+<a class="font-body-sm text-body-sm text-gris-niebla hover:text-hueso transition-colors duration-150" href="#nosotros">Nosotros</a>
+<a class="font-body-sm text-body-sm text-gris-niebla hover:text-hueso transition-colors duration-150" href="#contacto">Contacto</a>
+</nav>
+<!-- Botón Cotización -->
+<a class="h-10 px-4 rounded-lg border border-linea bg-grafito hover:border-hueso/30 text-hueso flex items-center gap-2 font-body-sm text-body-sm transition-colors duration-150 focus:outline-2 focus:outline-cian-dato" href="#contacto">
+<span class="material-symbols-outlined text-[18px] text-lima-electrico">shopping_cart</span>
+<span>Cotización</span>
+<span class="px-1.5 py-0.5 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-cian-dato" id="quote-counter">0</span>
+</a>
+</div>
+</header>
+<main>
+<!-- 3. Hero asimétrico -->
+<section class="py-24 border-b border-linea" id="inicio">
+<div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Izquierda 55% (~7 cols) -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<span class="font-label-mono text-label-mono text-lima-electrico mb-4">Tecnología que responde</span>
+<h1 class="font-headline-display text-headline-display text-hueso mb-6">
+            Hardware que impulsa. Soporte que responde.
+          </h1>
+<p class="font-body-md text-body-md text-gris-niebla max-w-xl mb-8">
+            Equipos, componentes y mantenimiento con asesoría clara. Te ayudamos a elegir bien hoy y a mantener tu tecnología funcionando mañana.
+          </p>
+<div class="flex flex-wrap items-center gap-4 mb-10">
+<a class="h-12 px-6 rounded-lg bg-lima-electrico hover:bg-primary-fixed text-azul-noche font-body-sm text-body-sm font-semibold flex items-center gap-2 transition-colors duration-150 focus:outline-2 focus:outline-cian-dato" href="#catalogo">
+<span>Explorar hardware</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="h-12 px-6 rounded-lg border border-hueso/30 bg-transparent hover:border-hueso text-hueso font-body-sm text-body-sm font-medium flex items-center gap-2 transition-colors duration-150 focus:outline-2 focus:outline-cian-dato" href="#contacto">
+<span>Solicitar diagnóstico</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+</div>
+<div class="flex flex-wrap items-center gap-8 pt-6 border-t border-linea w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-exito">check_circle</span>
+<span class="font-body-sm text-body-sm text-hueso">Asesoría sin complicaciones</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-exito">check_circle</span>
+<span class="font-body-sm text-body-sm text-hueso">Garantía por escrito</span>
+</div>
+</div>
+</div>
+<!-- Derecha 45% (~5 cols): Bay de diagnóstico -->
+<div class="lg:col-span-5">
+<div class="relative bg-grafito border border-linea rounded-lg p-6">
+<!-- Corner registration marks -->
+<span class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-lima-electrico -translate-x-px -translate-y-px"></span>
+<span class="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-lima-electrico translate-x-px -translate-y-px"></span>
+<span class="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-lima-electrico -translate-x-px translate-y-px"></span>
+<span class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-lima-electrico translate-x-px translate-y-px"></span>
+<!-- Top measurement bar -->
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-linea">
+<span class="font-label-mono text-label-mono text-cian-dato">BAY DE DIAGNÓSTICO // TN-01</span>
+<div class="flex items-center gap-1">
+<span class="w-1 h-2 bg-linea"></span>
+<span class="w-1 h-3 bg-gris-niebla"></span>
+<span class="w-1 h-2 bg-linea"></span>
+<span class="w-1 h-4 bg-lima-electrico"></span>
+<span class="w-1 h-2 bg-linea"></span>
+</div>
+</div>
+<!-- Line-art SVG workstation -->
+<div class="py-4 flex items-center justify-center bg-azul-noche border border-linea rounded-lg mb-4">
+<svg aria-label="Ilustración técnica de estación de trabajo" class="w-full h-52" fill="none" viewbox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid ticks -->
+<line stroke="#1F2C40" stroke-width="1" x1="16" x2="24" y1="20" y2="20"></line>
+<line stroke="#1F2C40" stroke-width="1" x1="16" x2="24" y1="110" y2="110"></line>
+<line stroke="#1F2C40" stroke-width="1" x1="16" x2="24" y1="200" y2="200"></line>
+<!-- Monitor -->
+<rect fill="#0E1624" height="104" rx="2" stroke="#F2EFE6" stroke-width="1.5" width="160" x="44" y="34"></rect>
+<rect height="84" stroke="#1F2C40" stroke-width="1" width="144" x="52" y="42"></rect>
+<polyline fill="none" points="68,96 92,76 116,88 144,60 176,72" stroke="#63D7F2" stroke-width="1.5"></polyline>
+<circle cx="144" cy="60" fill="#C8F04B" r="3"></circle>
+<!-- Monitor Stand -->
+<line stroke="#F2EFE6" stroke-width="1.5" x1="124" x2="124" y1="138" y2="158"></line>
+<line stroke="#F2EFE6" stroke-width="1.5" x1="94" x2="154" y1="158" y2="158"></line>
+<!-- Tower -->
+<rect fill="#0E1624" height="142" rx="2" stroke="#F2EFE6" stroke-width="1.5" width="84" x="228" y="34"></rect>
+<line stroke="#1F2C40" stroke-width="1" x1="240" x2="300" y1="54" y2="54"></line>
+<circle cx="294" cy="44" fill="#C8F04B" r="3"></circle>
+<!-- Fan / GPU inside tower -->
+<circle cx="270" cy="96" r="22" stroke="#63D7F2" stroke-dasharray="4 3" stroke-width="1.2"></circle>
+<circle cx="270" cy="96" r="6" stroke="#F2EFE6" stroke-width="1.2"></circle>
+<rect height="14" stroke="#1F2C40" stroke-width="1" width="56" x="242" y="132"></rect>
+<line stroke="#C8F04B" stroke-width="1.5" x1="248" x2="278" y1="139" y2="139"></line>
+<!-- Keyboard -->
+<rect fill="#0E1624" height="18" rx="2" stroke="#F2EFE6" stroke-width="1.5" width="144" x="52" y="172"></rect>
+<line stroke="#63D7F2" stroke-dasharray="6 4" stroke-width="1" x1="62" x2="186" y1="181" y2="181"></line>
+</svg>
+</div>
+<!-- Pinned mono labels -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="p-3 bg-grafito-elevado border border-linea rounded-lg">
+<div class="font-label-mono text-label-mono text-lima-electrico">Equipo protegido</div>
+<div class="font-body-sm text-body-sm text-gris-niebla mt-1">Mantenimiento preventivo</div>
+</div>
+<div class="p-3 bg-grafito-elevado border border-linea rounded-lg">
+<div class="font-label-mono text-label-mono text-cian-dato">Soporte especializado</div>
+<div class="font-body-sm text-body-sm text-gris-niebla mt-1">Diagnóstico claro y transparente</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Franja de capacidades -->
+<section class="border-b border-linea bg-grafito">
+<div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-linea">
+<div class="py-6 sm:pr-6 flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-lima-electrico mt-0.5">devices</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-hueso">Venta de hardware</h2>
+<p class="font-body-sm text-body-sm text-gris-niebla">Equipos y componentes</p>
+</div>
+</div>
+<div class="py-6 sm:px-6 flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-lima-electrico mt-0.5">build</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-hueso">Mantenimiento</h2>
+<p class="font-body-sm text-body-sm text-gris-niebla">Preventivo y correctivo</p>
+</div>
+</div>
+<div class="py-6 sm:px-6 flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-lima-electrico mt-0.5">bolt</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-hueso">Actualizaciones</h2>
+<p class="font-body-sm text-body-sm text-gris-niebla">Más velocidad y capacidad</p>
+</div>
+</div>
+<div class="py-6 sm:pl-6 flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-lima-electrico mt-0.5">support_agent</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-hueso">Soporte técnico</h2>
+<p class="font-body-sm text-body-sm text-gris-niebla">Hogares y negocios</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Sección de vista previa del catálogo -->
+<section class="py-24 border-b border-linea" id="catalogo">
+<div class="max-w-[1240px] mx-auto px-6">
+<!-- Cabecera -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+<div class="lg:col-span-7">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">CATÁLOGO</span>
+<h2 class="font-headline-lg text-headline-lg text-hueso">El componente correcto. Sin adivinar.</h2>
+</div>
+<div class="lg:col-span-5">
+<p class="font-body-md text-body-md text-gris-niebla">
+              Seleccionamos opciones para trabajo, estudio y entretenimiento. Agrega lo que necesitas y recibe una cotización personalizada.
+            </p>
+</div>
+</div>
+<!-- Fila de herramientas -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-linea">
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 flex-1">
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined text-[18px] text-gris-niebla absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full h-10 pl-10 pr-4 rounded-lg bg-grafito-elevado border border-linea text-hueso placeholder:text-gris-niebla font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0" id="catalog-search" placeholder="Buscar laptop, SSD, memoria RAM…" type="text"/>
+</div>
+<div class="relative">
+<select class="h-10 pl-3 pr-9 rounded-lg bg-grafito-elevado border border-linea text-hueso font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0 appearance-none">
+<option>Ordenar: destacados</option>
+<option>Precio: menor a mayor</option>
+<option>Precio: mayor a menor</option>
+</select>
+<span class="material-symbols-outlined text-[18px] text-gris-niebla absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Pestañas de filtro -->
+<div aria-label="Filtros de catálogo" class="flex flex-wrap items-center gap-2" role="tablist">
+<button class="filter-tab h-9 px-3 rounded-lg bg-lima-electrico text-azul-noche font-body-sm text-body-sm font-medium" data-filter="todos" type="button">Todos</button>
+<button class="filter-tab h-9 px-3 rounded-lg bg-grafito border border-linea text-gris-niebla hover:text-hueso font-body-sm text-body-sm" data-filter="computo" type="button">Cómputo</button>
+<button class="filter-tab h-9 px-3 rounded-lg bg-grafito border border-linea text-gris-niebla hover:text-hueso font-body-sm text-body-sm" data-filter="componentes" type="button">Componentes</button>
+<button class="filter-tab h-9 px-3 rounded-lg bg-grafito border border-linea text-gris-niebla hover:text-hueso font-body-sm text-body-sm" data-filter="perifericos" type="button">Periféricos</button>
+<button class="filter-tab h-9 px-3 rounded-lg bg-grafito border border-linea text-gris-niebla hover:text-hueso font-body-sm text-body-sm" data-filter="redes" type="button">Redes e impresión</button>
+</div>
+</div>
+<!-- Línea de resultados -->
+<div class="flex items-center justify-between py-4">
+<span class="font-label-mono text-label-mono text-gris-niebla">12 productos</span>
+<span class="font-label-mono text-label-mono text-cian-dato">Precios de demostración en MXN</span>
+</div>
+<!-- Cuadrícula de productos (4 columnas, 2 filas) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="product-grid">
+<!-- 1) Laptop Nova 14 -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="computo">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">laptop_mac</span>
+<span class="px-2 py-0.5 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-lima-electrico">Más solicitada</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Laptop Nova 14</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Portátil equilibrada para estudio, oficina y trabajo remoto.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>CPU</span><span class="text-hueso">Ryzen 5</span></div>
+<div class="flex justify-between"><span>RAM</span><span class="text-hueso">16 GB RAM</span></div>
+<div class="flex justify-between"><span>ALMACENAMIENTO</span><span class="text-hueso">512 GB SSD</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla line-through">$13,990 MXN</div>
+<div class="font-headline-md text-headline-md text-cian-dato">$12,490 MXN</div>
+</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 2) PC Nova Core -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="computo">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">desktop_windows</span>
+<span class="px-2 py-0.5 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-hueso">A tu medida</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">PC Nova Core</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Computadora de escritorio lista para productividad y edición básica.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>CPU</span><span class="text-hueso">Core i5</span></div>
+<div class="flex justify-between"><span>RAM</span><span class="text-hueso">16 GB RAM</span></div>
+<div class="flex justify-between"><span>ALMACENAMIENTO</span><span class="text-hueso">1 TB SSD</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div class="font-headline-md text-headline-md text-cian-dato">$15,990 MXN</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 3) Monitor Pixel 24" -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="perifericos">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">monitor</span>
+<span class="px-2 py-0.5 rounded bg-cian-dato text-azul-noche font-label-mono text-label-mono">Oferta</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Monitor Pixel 24”</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Imagen nítida y marcos delgados para tu espacio de trabajo.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>TAMAÑO</span><span class="text-hueso">24 pulgadas</span></div>
+<div class="flex justify-between"><span>RESOLUCIÓN</span><span class="text-hueso">Full HD</span></div>
+<div class="flex justify-between"><span>TASA</span><span class="text-hueso">75 Hz</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla line-through">$3,199 MXN</div>
+<div class="font-headline-md text-headline-md text-cian-dato">$2,899 MXN</div>
+</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 4) SSD Astra 1 TB -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="componentes">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">hard_drive</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">SSD Astra 1 TB</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Almacenamiento rápido para acelerar encendido y aplicaciones.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>CAPACIDAD</span><span class="text-hueso">1 TB</span></div>
+<div class="flex justify-between"><span>TIPO</span><span class="text-hueso">NVMe</span></div>
+<div class="flex justify-between"><span>INTERFAZ</span><span class="text-hueso">PCIe 3.0</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div class="font-headline-md text-headline-md text-cian-dato">$1,299 MXN</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 5) RAM Vector 16 GB -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="componentes">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">memory</span>
+<span class="px-2 py-0.5 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-exito">Upgrade fácil</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">RAM Vector 16 GB</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Más capacidad para multitarea, navegador y programas exigentes.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>CAPACIDAD</span><span class="text-hueso">16 GB</span></div>
+<div class="flex justify-between"><span>TIPO</span><span class="text-hueso">DDR4</span></div>
+<div class="flex justify-between"><span>FRECUENCIA</span><span class="text-hueso">3200 MHz</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla line-through">$899 MXN</div>
+<div class="font-headline-md text-headline-md text-cian-dato">$749 MXN</div>
+</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 6) GPU Vertex 8 GB -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="componentes">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">developer_board</span>
+<span class="px-2 py-0.5 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-alerta">Últimas piezas</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">GPU Vertex 8 GB</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Gráficos dedicados para gaming en Full HD y flujos creativos.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>MEMORIA</span><span class="text-hueso">8 GB GDDR6</span></div>
+<div class="flex justify-between"><span>SALIDA 1</span><span class="text-hueso">HDMI</span></div>
+<div class="flex justify-between"><span>SALIDA 2</span><span class="text-hueso">DisplayPort</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div class="font-headline-md text-headline-md text-cian-dato">$5,499 MXN</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 7) Procesador Núcleo 5 -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="componentes">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">select_all</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Procesador Núcleo 5</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Seis núcleos para una experiencia ágil en trabajo y juegos.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>NÚCLEOS</span><span class="text-hueso">6 núcleos</span></div>
+<div class="flex justify-between"><span>HILOS</span><span class="text-hueso">12 hilos</span></div>
+<div class="flex justify-between"><span>GRÁFICOS</span><span class="text-hueso">Integrados</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div class="font-headline-md text-headline-md text-cian-dato">$3,299 MXN</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+<!-- 8) Teclado Switch TKL -->
+<article class="product-card bg-grafito border border-linea rounded-lg p-5 flex flex-col justify-between" data-category="perifericos">
+<div>
+<div class="flex items-center justify-between pb-3 mb-4 border-b border-linea">
+<span class="material-symbols-outlined text-[20px] text-cian-dato">keyboard</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Teclado Switch TKL</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Formato compacto, respuesta precisa e iluminación ajustable.</p>
+<div class="space-y-1.5 py-3 border-t border-b border-linea font-label-mono text-label-mono text-gris-niebla">
+<div class="flex justify-between"><span>TIPO</span><span class="text-hueso">Mecánico</span></div>
+<div class="flex justify-between"><span>FORMATO</span><span class="text-hueso">TKL</span></div>
+<div class="flex justify-between"><span>CONEXIÓN</span><span class="text-hueso">USB-C</span></div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<div class="font-headline-md text-headline-md text-cian-dato">$899 MXN</div>
+<button class="add-quote-btn h-9 px-3 rounded-lg bg-grafito-elevado border border-linea hover:border-lima-electrico text-hueso font-body-sm text-body-sm flex items-center gap-1 transition-colors duration-150" type="button">
+<span class="material-symbols-outlined text-[16px] text-lima-electrico">add</span>
+<span>Agregar</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. Sección de Mantenimiento -->
+<section class="py-24 border-b border-linea" id="mantenimiento">
+<div class="max-w-[1240px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12">
+<div class="lg:col-span-7">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">MANTENIMIENTO</span>
+<h2 class="font-headline-lg text-headline-lg text-hueso">Menos fallas. Más rendimiento.</h2>
+</div>
+<div class="lg:col-span-5">
+<p class="font-body-md text-body-md text-gris-niebla">
+              Del diagnóstico a la solución, te explicamos qué tiene tu equipo y qué conviene hacer antes de realizar cualquier trabajo.
+            </p>
+</div>
+</div>
+<!-- 4 paneles 2x2 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+<div class="bg-grafito border border-linea rounded-lg p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-linea">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[22px] text-lima-electrico">cleaning_services</span>
+<h3 class="font-headline-md text-headline-md text-hueso">Mantenimiento preventivo</h3>
+</div>
+<span class="font-label-mono text-label-mono text-cian-dato">Desde $450</span>
+</div>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Limpieza y revisión completa para prevenir fallas y mejorar la temperatura.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Limpieza interna y externa</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Cambio de pasta térmica</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Revisión de estado general</li>
+</ul>
+</div>
+</div>
+<div class="bg-grafito border border-linea rounded-lg p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-linea">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[22px] text-lima-electrico">troubleshoot</span>
+<h3 class="font-headline-md text-headline-md text-hueso">Diagnóstico y reparación</h3>
+</div>
+<span class="font-label-mono text-label-mono text-cian-dato">Diagnóstico desde $250</span>
+</div>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Encontramos el origen de la falla y te explicamos las opciones de solución.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Pruebas de hardware y software</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Presupuesto antes de reparar</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Pruebas finales de funcionamiento</li>
+</ul>
+</div>
+</div>
+<div class="bg-grafito border border-linea rounded-lg p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-linea">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[22px] text-lima-electrico">speed</span>
+<h3 class="font-headline-md text-headline-md text-hueso">Optimización y upgrades</h3>
+</div>
+<span class="font-label-mono text-label-mono text-cian-dato">Mano de obra desde $550</span>
+</div>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Mejoramos la velocidad de tu equipo sin recomendar cambios innecesarios.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Instalación de SSD y RAM</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Sistema y controladores</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Migración de información</li>
+</ul>
+</div>
+</div>
+<div class="bg-grafito border border-linea rounded-lg p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-4 mb-4 border-b border-linea">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[22px] text-lima-electrico">corporate_fare</span>
+<h3 class="font-headline-md text-headline-md text-hueso">Soporte para negocios</h3>
+</div>
+<span class="font-label-mono text-label-mono text-cian-dato">Plan personalizado</span>
+</div>
+<p class="font-body-sm text-body-sm text-gris-niebla mb-4">Apoyo técnico para mantener operando tus equipos y tu espacio de trabajo.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Instalación de estaciones</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Redes y respaldos básicos</li>
+<li class="flex items-center gap-2 font-body-sm text-body-sm text-hueso"><span class="material-symbols-outlined text-[16px] text-exito">check</span>Planes según tus necesidades</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Banda de proceso 3 pasos -->
+<div class="bg-grafito border border-linea rounded-lg p-8">
+<div class="mb-8">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">ASÍ DE SIMPLE</span>
+<h3 class="font-headline-md text-headline-md text-hueso">Un proceso claro, de principio a fin.</h3>
+</div>
+<div class="relative grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="hidden md:block absolute top-4 left-0 right-0 h-px bg-linea z-0"></div>
+<div class="relative z-10 bg-grafito pr-4">
+<span class="inline-block px-2 py-1 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-lima-electrico mb-3">01</span>
+<h4 class="font-headline-md text-headline-md text-hueso mb-1">Cuéntanos qué pasa</h4>
+<p class="font-body-sm text-body-sm text-gris-niebla">Describe la falla o el objetivo que quieres lograr.</p>
+</div>
+<div class="relative z-10 bg-grafito pr-4">
+<span class="inline-block px-2 py-1 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-lima-electrico mb-3">02</span>
+<h4 class="font-headline-md text-headline-md text-hueso mb-1">Revisamos y cotizamos</h4>
+<p class="font-body-sm text-body-sm text-gris-niebla">Recibes un diagnóstico y una propuesta antes de autorizar.</p>
+</div>
+<div class="relative z-10 bg-grafito">
+<span class="inline-block px-2 py-1 rounded bg-grafito-elevado border border-linea font-label-mono text-label-mono text-lima-electrico mb-3">03</span>
+<h4 class="font-headline-md text-headline-md text-hueso mb-1">Resolvemos y entregamos</h4>
+<p class="font-body-sm text-body-sm text-gris-niebla">Probamos el equipo y te damos recomendaciones de cuidado.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Sección Nosotros -->
+<section class="py-24 border-b border-linea" id="nosotros">
+<div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">NOSOTROS</span>
+<h2 class="font-headline-lg text-headline-lg text-hueso mb-6">Tecnología explicada en tu idioma.</h2>
+<p class="font-body-md text-body-md text-gris-niebla mb-6">
+            No se trata de venderte lo más costoso, sino de encontrar lo que realmente necesitas. Combinamos hardware confiable con un servicio técnico cercano y transparente.
+          </p>
+<a class="inline-flex items-center gap-2 font-body-sm text-body-sm text-cian-dato hover:text-hueso transition-colors duration-150" href="#contacto">
+<span>Hablemos de tu equipo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="lg:col-span-7 space-y-4">
+<div class="bg-grafito border border-linea rounded-lg p-6">
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Decisiones con confianza</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla">Presupuesto claro, opciones comparables y garantía por escrito.</p>
+</div>
+<div class="bg-grafito border border-linea rounded-lg p-6">
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Atención humana</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla">Escuchamos tus necesidades y resolvemos tus dudas sin tecnicismos innecesarios.</p>
+</div>
+<div class="bg-grafito border border-linea rounded-lg p-6">
+<h3 class="font-headline-md text-headline-md text-hueso mb-1">Soluciones a tu medida</h3>
+<p class="font-body-sm text-body-sm text-gris-niebla">Desde una actualización puntual hasta el equipamiento de tu espacio de trabajo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Sección de Preguntas Frecuentes (FAQ) -->
+<section class="py-24 border-b border-linea" id="faq">
+<div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">PREGUNTAS FRECUENTES</span>
+<h2 class="font-headline-lg text-headline-lg text-hueso mb-4">Antes de llevar tu equipo.</h2>
+<p class="font-body-md text-body-md text-gris-niebla mb-6">¿Tienes otra duda? Escríbenos y te orientamos.</p>
+<a class="inline-flex items-center gap-2 font-body-sm text-body-sm text-cian-dato hover:text-hueso transition-colors duration-150" href="#contacto">
+<span>Hacer una pregunta</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="lg:col-span-7 space-y-3" id="faq-accordion">
+<!-- Item 1 (abierto) -->
+<div class="faq-item bg-grafito border border-linea rounded-lg">
+<button aria-expanded="true" class="faq-trigger w-full px-6 py-4 flex items-center justify-between text-left" type="button">
+<span class="font-headline-md text-headline-md text-hueso">¿El diagnóstico tiene costo?</span>
+<span class="material-symbols-outlined text-[20px] text-lima-electrico faq-icon">expand_less</span>
+</button>
+<div class="faq-content px-6 pb-5 font-body-sm text-body-sm text-gris-niebla">
+              La revisión básica tiene un costo de ejemplo de $250 MXN. Si autorizas la reparación, puede descontarse del servicio final; confírmalo al cotizar.
+            </div>
+</div>
+<!-- Item 2 -->
+<div class="faq-item bg-grafito border border-linea rounded-lg">
+<button aria-expanded="false" class="faq-trigger w-full px-6 py-4 flex items-center justify-between text-left" type="button">
+<span class="font-headline-md text-headline-md text-hueso">¿Cuánto tarda un mantenimiento?</span>
+<span class="material-symbols-outlined text-[20px] text-gris-niebla faq-icon">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-5 font-body-sm text-body-sm text-gris-niebla">
+              Depende del estado del equipo y de la disponibilidad de refacciones. Después del diagnóstico recibirás un tiempo estimado antes de autorizar.
+            </div>
+</div>
+<!-- Item 3 -->
+<div class="faq-item bg-grafito border border-linea rounded-lg">
+<button aria-expanded="false" class="faq-trigger w-full px-6 py-4 flex items-center justify-between text-left" type="button">
+<span class="font-headline-md text-headline-md text-hueso">¿Puedo cotizar una computadora a mi medida?</span>
+<span class="material-symbols-outlined text-[20px] text-gris-niebla faq-icon">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-5 font-body-sm text-body-sm text-gris-niebla">
+              Sí. Cuéntanos para qué la usarás y tu presupuesto; te propondremos una configuración equilibrada, sin componentes innecesarios.
+            </div>
+</div>
+<!-- Item 4 -->
+<div class="faq-item bg-grafito border border-linea rounded-lg">
+<button aria-expanded="false" class="faq-trigger w-full px-6 py-4 flex items-center justify-between text-left" type="button">
+<span class="font-headline-md text-headline-md text-hueso">¿Ofrecen garantía?</span>
+<span class="material-symbols-outlined text-[20px] text-gris-niebla faq-icon">expand_more</span>
+</button>
+<div class="faq-content hidden px-6 pb-5 font-body-sm text-body-sm text-gris-niebla">
+              Los productos y servicios incluyen condiciones de garantía por escrito. La cobertura y vigencia varían según el trabajo o fabricante.
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Sección de Contacto -->
+<section class="py-24 border-b border-linea" id="contacto">
+<div class="max-w-[1240px] mx-auto px-6">
+<div class="relative bg-grafito border border-linea rounded-lg p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Corner registration marks -->
+<span class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-lima-electrico -translate-x-px -translate-y-px"></span>
+<span class="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-lima-electrico translate-x-px -translate-y-px"></span>
+<span class="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-lima-electrico -translate-x-px translate-y-px"></span>
+<span class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-lima-electrico translate-x-px translate-y-px"></span>
+<div class="lg:col-span-5">
+<span class="font-label-mono text-label-mono text-lima-electrico block mb-2">CONTACTO</span>
+<h2 class="font-headline-lg text-headline-lg text-hueso mb-4">Tu próximo upgrade empieza aquí.</h2>
+<p class="font-body-md text-body-md text-gris-niebla mb-8">
+              Cuéntanos qué necesitas. Te responderemos con las mejores opciones para tu equipo y presupuesto.
+            </p>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-cian-dato mt-0.5">call</span>
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla">TELÉFONO / WHATSAPP</div>
+<div class="font-body-sm text-body-sm text-hueso">(55) 0000-0000</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-cian-dato mt-0.5">mail</span>
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla">CORREO</div>
+<div class="font-body-sm text-body-sm text-hueso">hola@technova.example</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-[20px] text-cian-dato mt-0.5">location_on</span>
+<div>
+<div class="font-label-mono text-label-mono text-gris-niebla">COBERTURA</div>
+<div class="font-body-sm text-body-sm text-hueso">Atención local y soporte remoto</div>
+</div>
+</div>
+</div>
+</div>
+<form class="lg:col-span-7 space-y-5" onsubmit="event.preventDefault();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-body-sm text-body-sm text-hueso mb-1.5" for="contact-name">Nombre</label>
+<input class="w-full h-11 px-3 rounded-lg bg-grafito-elevado border border-linea text-hueso placeholder:text-gris-niebla font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0" id="contact-name" placeholder="¿Cómo te llamas?" type="text"/>
+</div>
+<div>
+<label class="block font-body-sm text-body-sm text-hueso mb-1.5" for="contact-phone">Teléfono</label>
+<input class="w-full h-11 px-3 rounded-lg bg-grafito-elevado border border-linea text-hueso placeholder:text-gris-niebla font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0" id="contact-phone" placeholder="Tu número de contacto" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-body-sm text-body-sm text-hueso mb-1.5" for="contact-need">¿Qué necesitas?</label>
+<select class="w-full h-11 px-3 rounded-lg bg-grafito-elevado border border-linea text-hueso font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0" id="contact-need">
+<option>Compra de hardware</option>
+<option>Otro servicio</option>
+</select>
+</div>
+<div>
+<label class="block font-body-sm text-body-sm text-hueso mb-1.5" for="contact-details">Cuéntanos los detalles</label>
+<textarea class="w-full p-3 rounded-lg bg-grafito-elevado border border-linea text-hueso placeholder:text-gris-niebla font-body-sm text-body-sm focus:border-lima-electrico focus:ring-0" id="contact-details" placeholder="Ej. Mi laptop tarda mucho en encender y quiero mejorar su velocidad…" rows="4"></textarea>
+</div>
+<button class="w-full h-12 rounded-lg bg-lima-electrico hover:bg-primary-fixed text-azul-noche font-body-sm text-body-sm font-semibold flex items-center justify-center gap-2 transition-colors duration-150 focus:outline-2 focus:outline-cian-dato" type="submit">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Enviar por WhatsApp</span>
+</button>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-gris-niebla">
+<span class="material-symbols-outlined text-[16px] text-exito">verified_user</span>
+<span>No almacenamos tus datos. Se abrirá WhatsApp con tu mensaje listo para enviar.</span>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- 10. Footer -->
+<footer class="w-full bg-azul-noche">
+<div class="max-w-[1240px] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Columna 1 -->
+<div>
+<div class="flex items-center gap-2 mb-4">
+<span class="font-headline-md text-headline-md text-hueso tracking-tight">TECHNOVA HARDWARE</span>
+<span class="px-1.5 py-0.5 rounded bg-lima-electrico text-azul-noche font-label-mono text-label-mono">DEMO</span>
+</div>
+<p class="font-body-sm text-body-sm text-gris-niebla">
+          Hardware confiable y mantenimiento profesional para que tu tecnología nunca se detenga.
+        </p>
+</div>
+<!-- Columna 2 -->
+<div>
+<div class="font-label-mono text-label-mono text-lima-electrico mb-4">EXPLORA</div>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#catalogo">Hardware</a></li>
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#mantenimiento">Mantenimiento</a></li>
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#nosotros">Nosotros</a></li>
+</ul>
+</div>
+<!-- Columna 3 -->
+<div>
+<div class="font-label-mono text-label-mono text-lima-electrico mb-4">AYUDA</div>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#contacto">Cotizar</a></li>
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#contacto">Contacto</a></li>
+<li><a class="text-gris-niebla hover:text-hueso transition-colors duration-150" href="#contacto">Ver cotización</a></li>
+</ul>
+</div>
+<!-- Columna 4 -->
+<div class="bg-grafito border border-linea rounded-lg p-5">
+<div class="font-label-mono text-label-mono text-cian-dato mb-1">¿LISTO PARA EMPEZAR?</div>
+<p class="font-body-sm text-body-sm text-hueso mb-4">Conversemos sobre tu equipo.</p>
+<a class="w-full h-10 rounded-lg bg-lima-electrico hover:bg-primary-fixed text-azul-noche font-body-sm text-body-sm font-semibold flex items-center justify-center transition-colors duration-150" href="#contacto">
+          Solicitar cotización
+        </a>
+</div>
+</div>
+<div class="border-t border-linea">
+<div class="max-w-[1240px] mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 font-body-sm text-body-sm text-gris-niebla">
+<span>© 2026 TechNova Hardware. Sitio de demostración.</span>
+<span>Productos, precios y datos de contacto son ejemplos.</span>
+</div>
+</div>
+</footer>
+<script>
+    // Quote counter interaction
+    let quoteCount = 0;
+    const quoteCounterEl = document.getElementById('quote-counter');
+    document.querySelectorAll('.add-quote-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        quoteCount++;
+        quoteCounterEl.textContent = quoteCount;
+      });
+    });
+
+    // Category filter tabs
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const productCards = document.querySelectorAll('.product-card');
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.getAttribute('data-filter');
+        filterTabs.forEach(t => {
+          t.classList.remove('bg-lima-electrico', 'text-azul-noche', 'font-medium');
+          t.classList.add('bg-grafito', 'border', 'border-linea', 'text-gris-niebla');
+        });
+        tab.classList.add('bg-lima-electrico', 'text-azul-noche', 'font-medium');
+        tab.classList.remove('bg-grafito', 'border', 'border-linea', 'text-gris-niebla');
+
+        productCards.forEach(card => {
+          const cat = card.getAttribute('data-category');
+          if (filter === 'todos' || cat === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+        const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+        trigger.setAttribute('aria-expanded', String(!isOpen));
+        content.classList.toggle('hidden');
+        icon.textContent = isOpen ? 'expand_more' : 'expand_less';
+        icon.classList.toggle('text-lima-electrico', !isOpen);
+        icon.classList.toggle('text-gris-niebla', isOpen);
+      });
+    });
+  </script>
+</body></html>
