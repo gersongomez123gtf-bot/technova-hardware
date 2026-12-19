@@ -2,6 +2,8 @@
 
 Sitio estático (HTML + CSS + JavaScript nativo, sin frameworks ni build) para una tienda de hardware y servicio técnico. Es una **demo**: los productos, precios y datos de contacto son ejemplos y el distintivo `DEMO` permanece visible en la marca.
 
+- **Sitio en línea:** https://gersongomez123gtf-bot.github.io/technova-hardware/
+- **Repositorio:** https://github.com/gersongomez123gtf-bot/technova-hardware
 - Diseño: **Taller técnico nocturno** (paleta azul noche, lima eléctrico y cian de dato; tipografías Archivo variable, IBM Plex Sans e IBM Plex Mono).
 - Referencia de diseño aprobada en Stitch: `.stitch/designs/home-desktop.html` y `.stitch/designs/home-desktop.png` (ver `.stitch/metadata.json` y `.stitch/DESIGN.md`).
 - La portada de escritorio se generó y aprobó en Stitch. Las vistas móviles se adaptaron en código (no se generaron pantallas adicionales en Stitch).
@@ -84,10 +86,17 @@ Revisión realizada con las skills `web-security-audit`, `web-security-configura
 - **Dependencias**: cero dependencias npm y cero JavaScript de terceros. El único recurso externo son las fuentes de Google (`fonts.googleapis.com` y `fonts.gstatic.com`), limitadas por CSP; si se quiere eliminar esa petición, se pueden autoalojar los archivos de fuente y ajustar la CSP.
 - **Privacidad**: el formulario no envía nada hasta que el usuario pulsa el botón y se abre WhatsApp; el mensaje queda listo para enviar y el usuario decide si lo manda.
 
-### Pendientes antes de publicar en producción
+### Publicación y pendientes para producción
 
-1. **HTTPS obligatorio** (el servidor local de pruebas es HTTP). Un hosting estático gratuito con HTTPS (por ejemplo GitHub Pages, Cloudflare Pages o Netlify) sirve el sitio sin backend.
-2. **Cabeceras HTTP** que una `<meta>` no puede imponer (especialmente `frame-ancestors`, `X-Content-Type-Options`, `Permissions-Policy` y HSTS una vez comprobado HTTPS). Si el hosting permite archivo de cabeceras, añade:
+El sitio demo está publicado en **GitHub Pages** con HTTPS:
+
+- **URL:** https://gersongomez123gtf-bot.github.io/technova-hardware/
+- **Repositorio:** https://github.com/gersongomez123gtf-bot/technova-hardware
+- **Publicación:** rama `main`, raíz del repositorio. Cada push a `main` reconstruye el sitio automáticamente.
+
+Pendientes antes de usarlo como sitio de producción:
+
+1. **Cabeceras HTTP** que una `<meta>` no puede imponer (especialmente `frame-ancestors`, `X-Content-Type-Options` y `Permissions-Policy`). GitHub Pages ya aplica HTTPS y HSTS, pero no permite personalizar cabeceras; si se migra a Cloudflare Pages o Netlify, añadir:
 
    ```
    /*
@@ -99,7 +108,7 @@ Revisión realizada con las skills `web-security-audit`, `web-security-configura
    ```
 
    (HSTS solo debe activarse cuando todo el dominio funcione por HTTPS.)
-3. Reemplazar los datos demo (nombre, teléfono, correo, precios, productos, número de WhatsApp real) y retirar el distintivo `DEMO` cuando corresponda.
-4. No se implementaron pagos, carrito con servidor, cuentas de usuario, base de datos ni automatizaciones n8n; cualquier integración futura debe mantener los secretos fuera del frontend (por ejemplo, a través de un backend o función serverless que hable con n8n).
+2. Reemplazar los datos demo (nombre, teléfono, correo, precios, productos, número de WhatsApp real) y retirar el distintivo `DEMO` cuando corresponda.
+3. No se implementaron pagos, carrito con servidor, cuentas de usuario, base de datos ni automatizaciones n8n; cualquier integración futura debe mantener los secretos fuera del frontend (por ejemplo, a través de un backend o función serverless que hable con n8n).
 
 Esta revisión reduce riesgos conocidos, pero ninguna auditoría puntual garantiza que el sitio sea "100 % seguro"; conviene repetirla antes de publicar y cada vez que se agreguen integraciones.
